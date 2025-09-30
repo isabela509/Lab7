@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ff73c0;
+    display: felx;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container{
+    background-color: #f8d1ec;
+    padding: 20px 40px;
+    border: 1px solid #8fc2ec;
+    border-radius: 8px;
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+label{
+    display:block;
+    text-align: left;
+    margin: 10px 0 5px;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #ffe281;
+    color: blueviolet;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+
+}
